@@ -1,0 +1,36 @@
+JARDÍN ETERNO — VERSIÓN CINEMATOGRÁFICA
+
+1. Extrae la carpeta completa.
+2. Mantén juntos index.html, jardin.css, los archivos jardin*.js y la carpeta libs.
+3. Abre index.html en un navegador moderno (Chrome, Edge o Firefox) con aceleración gráfica.
+   La primera carga tarda unos segundos porque genera texturas y modelos.
+
+Controles: WASD para moverte, ratón para mirar y espacio para saltar.
+Pulsa Comenzar exploración y haz clic en la escena si necesitas recuperar el control del ratón.
+
+CALIDAD
+Se ajusta sola si bajan los FPS. Para fijarla, añade al final de la dirección:
+  index.html?calidad=alta     (todos los efectos)
+  index.html?calidad=media    (sin profundidad de campo, sombras más ligeras)
+  index.html?calidad=baja     (para equipos modestos)
+Para fijar la hora y que no avance:  index.html?hora=17.5   (o 12, 23, etc.)
+
+MÚSICA
+M: sacar o guardar el reproductor. L: biblioteca. Flechas: cambiar canción. P: pausar (Espacio con la biblioteca abierta). Esc: cerrar biblioteca. Para YouTube, abre un terminal en esta carpeta, ejecuta
+  python -m http.server 8000
+y entra en http://localhost:8000
+
+FÍSICAS
+Cambian con el escenario, o elígelas en la biblioteca (L). Al flotar: Espacio sube, C o Shift bajan.
+
+MENÚ
+H vuelve al menú principal.
+
+ARCHIVOS
+  jardin-alma.js       menú, compañero e ilustraciones
+  jardin-fisicas.js    gravedad, viento, agua, tiempo y objetos
+  jardin-musica.js     reproductor, emociones, atmósfera y letras
+  jardin.js            escena, terreno, río, cielo, luz, controles y sonido
+  jardin-flora.js      flores, plantas, árboles, viento e instancing con LOD
+  jardin-texturas.js   texturas PBR generadas en el navegador
+  jardin-post.js       niebla, rayos de luz, oclusión, bloom, desenfoque y color
